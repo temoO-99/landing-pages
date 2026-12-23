@@ -1,0 +1,325 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "process": "Process",
+    "contact": "Contact",
+    "startProject": "Start Your Project"
+  },
+  "hero": {
+    "badge": "Premium Digital Agency",
+    "headline": "We Build Digital Products That Drive Business Growth",
+    "subheadline": "From high-converting websites and landing pages to enterprise-grade ERP systems, we transform ideas into scalable digital solutions.",
+    "primaryCTA": "Start Your Project",
+    "secondaryCTA": "View Our Work"
+  },
+  "trustedBy": {
+    "title": "Technologies We Build With"
+  },
+  "about": {
+    "label": "About Us",
+    "headline": "Transforming Businesses Through Digital Excellence",
+    "description": "Virello is a premium development agency specializing in building world-class digital products. We combine strategic thinking with cutting-edge technology to deliver solutions that drive real business results.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "To empower businesses with innovative digital solutions that accelerate growth and create lasting competitive advantages."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To be the most trusted digital transformation partner for businesses worldwide, known for excellence, innovation, and results."
+    },
+    "values": {
+      "title": "Core Values",
+      "items": [
+        {
+          "title": "Excellence",
+          "text": "We never compromise on quality"
+        },
+        {
+          "title": "Innovation",
+          "text": "We push boundaries every day"
+        },
+        {
+          "title": "Integrity",
+          "text": "We build trust through transparency"
+        },
+        {
+          "title": "Partnership",
+          "text": "Your success is our success"
+        }
+      ]
+    }
+  },
+  "services": {
+    "label": "Our Services",
+    "headline": "End-to-End Digital Solutions",
+    "description": "From concept to launch, we provide comprehensive digital services tailored to your business needs.",
+    "items": [
+      {
+        "title": "Custom Website Development",
+        "description": "High-performance, SEO-optimized websites built with modern technologies that convert visitors into customers."
+      },
+      {
+        "title": "Landing Page Design",
+        "description": "Conversion-focused landing pages designed to maximize ROI and drive qualified leads for your business."
+      },
+      {
+        "title": "ERP System Development",
+        "description": "Enterprise-grade ERP solutions that streamline operations, improve efficiency, and drive data-driven decisions."
+      },
+      {
+        "title": "Web Application Development",
+        "description": "Scalable web applications with robust architecture, real-time capabilities, and seamless user experiences."
+      },
+      {
+        "title": "UI/UX Design",
+        "description": "User-centered design that combines aesthetics with functionality to create memorable digital experiences."
+      },
+      {
+        "title": "Business Automation",
+        "description": "Intelligent automation solutions that eliminate repetitive tasks and optimize your business workflows."
+      }
+    ],
+    "cta": "Learn More"
+  },
+  "process": {
+    "label": "Our Process",
+    "headline": "How We Deliver Excellence",
+    "description": "A clear six-step process, from the first conversation to launch.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Discovery",
+        "description": "We dive deep into your business, goals, and challenges to understand exactly what you need."
+      },
+      {
+        "number": "02",
+        "title": "Strategy",
+        "description": "We craft a comprehensive roadmap with clear milestones, timelines, and success metrics."
+      },
+      {
+        "number": "03",
+        "title": "Design",
+        "description": "We create stunning, user-centered designs that align with your brand and delight your users."
+      },
+      {
+        "number": "04",
+        "title": "Development",
+        "description": "We build with clean, scalable code using the latest technologies and best practices."
+      },
+      {
+        "number": "05",
+        "title": "Testing",
+        "description": "We rigorously test every feature to ensure flawless performance across all devices and browsers."
+      },
+      {
+        "number": "06",
+        "title": "Launch",
+        "description": "We deploy your product with monitoring, documentation, and ongoing support for lasting success."
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "Sample Projects",
+    "headline": "Example Work",
+    "description": "Sample projects showing how a portfolio section would look.",
+    "categories": [
+      "All",
+      "Websites",
+      "Applications",
+      "ERP",
+      "UI/UX"
+    ],
+    "projects": [
+      {
+        "title": "Finova Banking Platform",
+        "category": "Applications",
+        "description": "A modern fintech web application with real-time transactions and analytics."
+      },
+      {
+        "title": "Nexus E-Commerce",
+        "category": "Websites",
+        "description": "High-converting e-commerce platform with advanced product customization."
+      },
+      {
+        "title": "MedCore ERP",
+        "category": "ERP",
+        "description": "Comprehensive healthcare management system for clinics and hospitals."
+      },
+      {
+        "title": "Aurora SaaS Dashboard",
+        "category": "Applications",
+        "description": "Enterprise analytics dashboard with real-time data visualization."
+      },
+      {
+        "title": "Vertex Corporate Site",
+        "category": "Websites",
+        "description": "Corporate website with immersive storytelling."
+      },
+      {
+        "title": "Pulse Mobile App",
+        "category": "UI/UX",
+        "description": "Fitness tracking app with gamified user experience design."
+      }
+    ],
+    "viewProject": "View Project"
+  },
+  "statistics": {
+    "items": [
+      {
+        "value": "6",
+        "suffix": "",
+        "label": "Service Areas"
+      },
+      {
+        "value": "6",
+        "suffix": "",
+        "label": "Process Steps"
+      },
+      {
+        "value": "11",
+        "suffix": "",
+        "label": "Technologies"
+      },
+      {
+        "value": "2",
+        "suffix": "",
+        "label": "Languages"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "label": "Why Virello",
+    "headline": "What You Can Expect",
+    "description": "We combine technical expertise with business acumen to deliver solutions that create real impact.",
+    "features": [
+      {
+        "title": "Fast Delivery",
+        "description": "Agile methodology ensures rapid delivery without compromising quality."
+      },
+      {
+        "title": "Scalable Architecture",
+        "description": "Future-proof solutions built to grow alongside your business."
+      },
+      {
+        "title": "Modern Technologies",
+        "description": "We leverage cutting-edge tech stacks for optimal performance."
+      },
+      {
+        "title": "Enterprise Security",
+        "description": "Security practices are part of the build from the start."
+      },
+      {
+        "title": "Dedicated Support",
+        "description": "Clear communication before, during and after launch."
+      },
+      {
+        "title": "Performance First",
+        "description": "Optimized for speed, SEO, and exceptional user experiences."
+      }
+    ]
+  },
+  "testimonials": {
+    "label": "Reviews",
+    "headline": "How Reviews Would Appear",
+    "description": "Placeholder text showing how client reviews would look.",
+    "items": [
+      {
+        "name": "Client name",
+        "role": "Placeholder",
+        "text": "Sample review text. A client's comment about their new website would go here."
+      },
+      {
+        "name": "Client name",
+        "role": "Placeholder",
+        "text": "Sample review text. A client's comment about an ERP project would go here."
+      },
+      {
+        "name": "Client name",
+        "role": "Placeholder",
+        "text": "Sample review text. A client's comment about a landing page would go here."
+      },
+      {
+        "name": "Client name",
+        "role": "Placeholder",
+        "text": "Sample review text. A client's comment about working with the team would go here."
+      }
+    ]
+  },
+  "techStack": {
+    "label": "Technology Stack",
+    "headline": "Built With Modern Technologies",
+    "description": "We use industry-leading technologies to ensure your product is fast, secure, and scalable.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Databases",
+    "erp": "ERP Solutions"
+  },
+  "cta": {
+    "headline": "Ready to Build Something Exceptional?",
+    "description": "Let's discuss how we can transform your ideas into powerful digital solutions that drive growth.",
+    "primary": "Book a Consultation",
+    "secondary": "Get a Free Quote"
+  },
+  "contact": {
+    "label": "Get In Touch",
+    "headline": "Let's Start Your Project",
+    "description": "Ready to transform your business? Reach out and let's discuss your next big idea.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "service": "Service Interested In",
+      "message": "Tell us about your project",
+      "submit": "Send Message",
+      "success": "This is a demo form, so nothing was sent.",
+      "services": [
+        "Website Development",
+        "Landing Page Design",
+        "ERP System",
+        "Web Application",
+        "UI/UX Design",
+        "Business Automation",
+        "Other"
+      ]
+    },
+    "info": {
+      "email": "hello@example.com",
+      "phone": "+1 (555) 555-0100",
+      "whatsapp": "+1 (555) 555-0100",
+      "location": "Sample address"
+    }
+  },
+  "footer": {
+    "description": "Premium digital solutions for ambitious businesses. We transform ideas into exceptional digital experiences.",
+    "services": "Services",
+    "company": "Company",
+    "resources": "Resources",
+    "contact": "Contact",
+    "links": {
+      "services": [
+        "Website Development",
+        "Landing Pages",
+        "ERP Systems",
+        "Web Applications",
+        "UI/UX Design"
+      ],
+      "company": [
+        "About Us",
+        "Our Process",
+        "Careers",
+        "Blog"
+      ],
+      "resources": [
+        "Case Studies",
+        "Documentation",
+        "FAQ",
+        "Privacy Policy"
+      ]
+    },
+    "rights": "All rights reserved.",
+    "tagline": "Crafted with precision. Built for growth."
+  }
+}
