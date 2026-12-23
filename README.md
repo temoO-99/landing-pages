@@ -2,67 +2,81 @@
 
 Twelve landing pages for cafes, salons, restaurants and garages. Each one has its own look, layout and motion idea.
 
+**[Open the live gallery](https://landing-pages-one-bay.vercel.app/)**
+
 All the businesses are fictional. Names, contact details, ratings and reviews are samples.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="./sites/notaluna-cafe"><img src="./docs/notaluna-cafe.jpg" width="100%" alt="Notaluna Cafe home page"></a>
-      <br><b>Notaluna Cafe</b><br>Cafe. Arabic, English.<br>Playful pop art with a piano-roll opening-hours chart.
+      <a href="https://landing-pages-one-bay.vercel.app/notaluna-cafe/"><img src="./docs/notaluna-cafe.jpg" width="100%" alt="Notaluna Cafe home page"></a>
+      <br><b>Notaluna Cafe</b><br>Cafe. Arabic, English.<br>Playful pop art with a piano-roll opening-hours chart.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/notaluna-cafe/">Demo</a> · <a href="./sites/notaluna-cafe">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="./sites/oreva-brasserie"><img src="./docs/oreva-brasserie.jpg" width="100%" alt="Oreva Brasserie Café home page"></a>
-      <br><b>Oreva Brasserie Café</b><br>Cafe. English, Arabic.<br>Warm paper collage with a hand-drawn palm map.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="./sites/brillo-taller"><img src="./docs/brillo-taller.jpg" width="100%" alt="Brillo Taller home page"></a>
-      <br><b>Brillo Taller</b><br>Car wash. Spanish, English.<br>Industrial stencil type, sideways-scrolling panels and a rating gauge.
-    </td>
-    <td width="50%" valign="top">
-      <a href="./sites/nuvar-coffee"><img src="./docs/nuvar-coffee.jpg" width="100%" alt="Nuvar Coffee home page"></a>
-      <br><b>Nuvar Coffee</b><br>Coffee shop. Arabic, English.<br>Terracotta and cobalt tiles built in SVG, with tilting cards.
+      <a href="https://landing-pages-one-bay.vercel.app/oreva-brasserie/"><img src="./docs/oreva-brasserie.jpg" width="100%" alt="Oreva Brasserie Café home page"></a>
+      <br><b>Oreva Brasserie Café</b><br>Cafe. English, Arabic.<br>Warm paper collage with a hand-drawn palm map.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/oreva-brasserie/">Demo</a> · <a href="./sites/oreva-brasserie">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="./sites/torqline-tyres"><img src="./docs/torqline-tyres.jpg" width="100%" alt="Torqline Tyre Centre home page"></a>
-      <br><b>Torqline Tyre Centre</b><br>Auto repair. English, Arabic.<br>Dark showroom with a lit wheel behind the name.
+      <a href="https://landing-pages-one-bay.vercel.app/brillo-taller/"><img src="./docs/brillo-taller.jpg" width="100%" alt="Brillo Taller home page"></a>
+      <br><b>Brillo Taller</b><br>Car wash. Spanish, English.<br>Industrial stencil type, sideways-scrolling panels and a rating gauge.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/brillo-taller/">Demo</a> · <a href="./sites/brillo-taller">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="./sites/velvet-comet-salon"><img src="./docs/velvet-comet-salon.jpg" width="100%" alt="Velvet Comet home page"></a>
-      <br><b>Velvet Comet</b><br>Beauty salon. English, Arabic.<br>Vintage barbershop poster in a bento grid.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="./sites/luminasa-restaurant"><img src="./docs/luminasa-restaurant.jpg" width="100%" alt="Luminasa home page"></a>
-      <br><b>Luminasa</b><br>Filipino restaurant. English, Arabic.<br>Glowing capiz-shell window that opens onto the page.
-    </td>
-    <td width="50%" valign="top">
-      <a href="./sites/noorva-salon"><img src="./docs/noorva-salon.jpg" width="100%" alt="NOORVA home page"></a>
-      <br><b>NOORVA</b><br>Hair and beauty. English, Arabic.<br>Brutalist grid in black, white and hot pink.
+      <a href="https://landing-pages-one-bay.vercel.app/nuvar-coffee/"><img src="./docs/nuvar-coffee.jpg" width="100%" alt="Nuvar Coffee home page"></a>
+      <br><b>Nuvar Coffee</b><br>Coffee shop. Arabic, English.<br>Terracotta and cobalt tiles built in SVG, with tilting cards.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/nuvar-coffee/">Demo</a> · <a href="./sites/nuvar-coffee">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="./sites/vaela-hair-studio"><img src="./docs/vaela-hair-studio.jpg" width="100%" alt="Vaela Hair Studio home page"></a>
-      <br><b>Vaela Hair Studio</b><br>Hair salon. English.<br>Magazine cover with layered strands of hair in SVG.
+      <a href="https://landing-pages-one-bay.vercel.app/torqline-tyres/"><img src="./docs/torqline-tyres.jpg" width="100%" alt="Torqline Tyre Centre home page"></a>
+      <br><b>Torqline Tyre Centre</b><br>Auto repair. English, Arabic.<br>Dark showroom with a lit wheel behind the name.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/torqline-tyres/">Demo</a> · <a href="./sites/torqline-tyres">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="./sites/jamr-alwadi-grill"><img src="./docs/jamr-alwadi-grill.jpg" width="100%" alt="Jamr Al-Wadi Grill home page"></a>
-      <br><b>Jamr Al-Wadi Grill</b><br>Barbecue restaurant. Arabic, English.<br>Quiet, minimal page with smoke lines over charcoal.
+      <a href="https://landing-pages-one-bay.vercel.app/velvet-comet-salon/"><img src="./docs/velvet-comet-salon.jpg" width="100%" alt="Velvet Comet home page"></a>
+      <br><b>Velvet Comet</b><br>Beauty salon. English, Arabic.<br>Vintage barbershop poster in a bento grid.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/velvet-comet-salon/">Demo</a> · <a href="./sites/velvet-comet-salon">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="./sites/ninth-ember-roasters"><img src="./docs/ninth-ember-roasters.jpg" width="100%" alt="Ninth Ember home page"></a>
-      <br><b>Ninth Ember</b><br>Coffee roastery. English.<br>Ordering page with a cart, drink options and table booking.
+      <a href="https://landing-pages-one-bay.vercel.app/luminasa-restaurant/"><img src="./docs/luminasa-restaurant.jpg" width="100%" alt="Luminasa home page"></a>
+      <br><b>Luminasa</b><br>Filipino restaurant. English, Arabic.<br>Glowing capiz-shell window that opens onto the page.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/luminasa-restaurant/">Demo</a> · <a href="./sites/luminasa-restaurant">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="./sites/rivane-coffee"><img src="./docs/rivane-coffee.jpg" width="100%" alt="Rivane Coffee home page"></a>
-      <br><b>Rivane Coffee</b><br>Coffee shop. English.<br>Menu filters, dark mode and a photo gallery.
+      <a href="https://landing-pages-one-bay.vercel.app/noorva-salon/"><img src="./docs/noorva-salon.jpg" width="100%" alt="NOORVA home page"></a>
+      <br><b>NOORVA</b><br>Hair and beauty. English, Arabic.<br>Brutalist grid in black, white and hot pink.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/noorva-salon/">Demo</a> · <a href="./sites/noorva-salon">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://landing-pages-one-bay.vercel.app/vaela-hair-studio/"><img src="./docs/vaela-hair-studio.jpg" width="100%" alt="Vaela Hair Studio home page"></a>
+      <br><b>Vaela Hair Studio</b><br>Hair salon. English.<br>Magazine cover with layered strands of hair in SVG.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/vaela-hair-studio/">Demo</a> · <a href="./sites/vaela-hair-studio">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://landing-pages-one-bay.vercel.app/jamr-alwadi-grill/"><img src="./docs/jamr-alwadi-grill.jpg" width="100%" alt="Jamr Al-Wadi Grill home page"></a>
+      <br><b>Jamr Al-Wadi Grill</b><br>Barbecue restaurant. Arabic, English.<br>Quiet, minimal page with smoke lines over charcoal.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/jamr-alwadi-grill/">Demo</a> · <a href="./sites/jamr-alwadi-grill">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://landing-pages-one-bay.vercel.app/ninth-ember-roasters/"><img src="./docs/ninth-ember-roasters.jpg" width="100%" alt="Ninth Ember home page"></a>
+      <br><b>Ninth Ember</b><br>Coffee roastery. English.<br>Ordering page with a cart, drink options and table booking.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/ninth-ember-roasters/">Demo</a> · <a href="./sites/ninth-ember-roasters">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://landing-pages-one-bay.vercel.app/rivane-coffee/"><img src="./docs/rivane-coffee.jpg" width="100%" alt="Rivane Coffee home page"></a>
+      <br><b>Rivane Coffee</b><br>Coffee shop. English.<br>Menu filters, dark mode and a photo gallery.<br>
+      <a href="https://landing-pages-one-bay.vercel.app/rivane-coffee/">Demo</a> · <a href="./sites/rivane-coffee">Code</a>
     </td>
   </tr>
 </table>

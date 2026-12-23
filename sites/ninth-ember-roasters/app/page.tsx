@@ -840,7 +840,7 @@ export default function App() {
                   <div className="text-xl">☕️</div>
                   <div className="text-xs">
                     <p className="text-[#fffaf0] font-semibold">"Morning coffee with turkey jam sandwich"</p>
-                    <p className="text-[#d0c5af]/70 text-[10px]">Updates by visitors · 2 weeks ago</p>
+                    <p className="text-[#d0c5af]/70 text-[10px]">Sample guest update</p>
                   </div>
                 </div>
               </div>
@@ -1493,7 +1493,7 @@ export default function App() {
           <div className="glass-panel p-8 sm:p-12 rounded-lg border border-[#d4af37]/30 flex flex-col lg:flex-row items-center justify-between gap-8">
             <div className="space-y-2 text-center lg:text-left">
               <h3 className="font-serif-luxury text-3xl font-bold text-[#fffaf0]">
-                Join the Fortune Coffee Club
+                Join the Ember Coffee Club
               </h3>
               <p className="text-xs text-[#d0c5af]">
                 Subscribe for private invitations to microlot cuppings and 10% off your first online coffee bean order.
@@ -1507,7 +1507,7 @@ export default function App() {
                 className="bg-[#0d0b0a] border border-[#3d2b1f] px-4 py-3 rounded text-xs text-[#fffaf0] focus:outline-none focus:border-[#d4af37] flex-1"
               />
               <button
-                onClick={() => showToast('✨ Welcome to the Fortune Club!')}
+                onClick={() => showToast('✨ Welcome to the Ember Club!')}
                 className="bg-[#d4af37] text-[#100d0b] px-6 py-3 rounded text-xs font-bold uppercase tracking-wider hover:bg-[#f2ca50] transition-all cursor-pointer whitespace-nowrap"
               >
                 Subscribe
