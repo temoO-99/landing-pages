@@ -1,0 +1,62 @@
+{
+  "name": "قهوة نوفار | Nuvar Coffee",
+  "category": "Coffee shop",
+  "categories": [
+    "Coffee shop"
+  ],
+  "country": "Saudi Arabia",
+  "city": "Dammam",
+  "address": "Sample address, Dammam, Saudi Arabia",
+  "neighborhood": "Seafront",
+  "phone": "+966 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dammam",
+  "location": {
+    "lat": 26.4207,
+    "lng": 50.0888
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "6 AM to 11:30 PM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "6 AM to 11:30 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "6 AM to 11:30 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "6 AM to 11:30 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "12:30 to 11:30 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "10 AM to 11:30 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "6 AM to 11:30 PM"
+    }
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 120
+  },
+  "languages": {
+    "primary": "ar",
+    "secondary": "en"
+  },
+  "design": {
+    "direction": "Mediterranean tile",
+    "directionBrief": "Terracotta and cobalt, generated SVG tile and arch motifs, warm rounded sans, sunny and welcoming, staggered card reveals.",
+    "layout": "Editorial layout with a sticky side label and long-form columns",
+    "motion": "Cursor-following glow and tilt cards with Framer Motion, GSAP timeline intro"
+  }
+}

@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cobalt: #173a8f;
+  --color-deep: #0f2463;
+  --color-ink: #14214a;
+  --color-glaze: #f3f6fb;
+  --color-clay: #a8431f;
+  --color-sun: #f6b73c;
+  --color-sky: #cfdcf5;
+  --font-display: var(--font-baloo), sans-serif;
+  --font-sans: var(--font-rubik), sans-serif;
+}
+
+body {
+  background: var(--color-glaze);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-clay);
+  outline-offset: 3px;
+}
+.on-dark :focus-visible,
+.on-dark:focus-visible {
+  outline-color: var(--color-sun);
+}
+
+section[id] {
+  scroll-margin-top: 8rem;
+}
+@media (min-width: 768px) {
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+}
+
+/* Editorial grid: sticky side label + long-form column */
+.editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  max-width: 78rem;
+  margin-inline: auto;
+  padding: 4.5rem 1.25rem;
+}
+.editorial > * {
+  min-width: 0;
+}
+@media (min-width: 768px) {
+  .editorial {
+    grid-template-columns: minmax(11rem, 1fr) minmax(0, 2.6fr);
+    gap: 3rem;
+    padding: 7rem 2rem;
+  }
+  .side {
+    position: sticky;
+    top: 6.5rem;
+    align-self: start;
+  }
+}
+.side h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.25rem, 4.4vw, 3.6rem);
+  line-height: 1.2;
+  color: var(--color-cobalt);
+}
+.side svg {
+  margin-top: 0.75rem;
+}
+
+/* A band of glazed tiles */
+.tile-band {
+  height: 40px;
+  background-color: var(--color-cobalt);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M20 2l5.3 7.7L34.7 5.3 30.3 14.7 38 20l-7.7 5.3 4.4 9.4-9.4-4.4L20 38l-5.3-7.7-9.4 4.4 4.4-9.4L2 20l7.7-5.3L5.3 5.3l9.4 4.4z' fill='%23f3f6fb'/%3E%3Ccircle cx='20' cy='20' r='7' fill='%23a8431f'/%3E%3Ccircle cx='20' cy='20' r='2.6' fill='%23f6b73c'/%3E%3C/svg%3E");
+  background-size: 40px 40px;
+}
+
+.bar {
+  transform-origin: left center;
+}
+[dir="rtl"] .bar {
+  transform-origin: right center;
+}

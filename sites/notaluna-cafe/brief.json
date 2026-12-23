@@ -1,0 +1,62 @@
+{
+  "name": "Notaluna Cafe",
+  "category": "Cafe",
+  "categories": [
+    "Cafe"
+  ],
+  "country": "Saudi Arabia",
+  "city": "Dammam",
+  "address": "Sample address, Dammam, Saudi Arabia",
+  "neighborhood": "Seafront",
+  "phone": "+966 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dammam",
+  "location": {
+    "lat": 26.4207,
+    "lng": 50.0888
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "Open 24 hours"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "Open 24 hours"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "Open 24 hours"
+    },
+    {
+      "day": "Thursday",
+      "hours": "Open 24 hours"
+    },
+    {
+      "day": "Friday",
+      "hours": "Open 24 hours"
+    },
+    {
+      "day": "Saturday",
+      "hours": "Open 24 hours"
+    },
+    {
+      "day": "Sunday",
+      "hours": "Open 24 hours"
+    }
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 120
+  },
+  "languages": {
+    "primary": "ar",
+    "secondary": "en"
+  },
+  "design": {
+    "direction": "Playful pop",
+    "directionBrief": "Saturated colour blocks, chunky rounded display type, sticker-style SVG shapes, bouncy springy motion, lots of personality.",
+    "layout": "Split hero with oversized type on one side and generated SVG art on the other",
+    "motion": "GSAP ScrollTrigger split-text headline reveal plus Framer Motion stagger"
+  }
+}

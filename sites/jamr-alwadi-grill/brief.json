@@ -1,0 +1,62 @@
+{
+  "name": "مشويات جمر الوادي",
+  "category": "Barbecue restaurant",
+  "categories": [
+    "Barbecue restaurant"
+  ],
+  "country": "Saudi Arabia",
+  "city": "Riyadh",
+  "address": "Sample address, Riyadh, Saudi Arabia",
+  "neighborhood": "City centre",
+  "phone": "+966 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Riyadh",
+  "location": {
+    "lat": 24.7136,
+    "lng": 46.6753
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "12 PM to 12:30 AM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "12 PM to 12:30 AM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "12 PM to 12:30 AM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "12 PM to 12:30 AM"
+    },
+    {
+      "day": "Friday",
+      "hours": "12 PM to 12:30 AM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "12 PM to 12:30 AM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "12 PM to 12:30 AM"
+    }
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 120
+  },
+  "languages": {
+    "primary": "ar",
+    "secondary": "en"
+  },
+  "design": {
+    "direction": "Japanese minimal",
+    "directionBrief": "Generous whitespace, hairline rules, a vertical text accent, muted matcha/ash palette, calm slow fades, refined small caps.",
+    "layout": "Full-bleed art hero with a centred wordmark and a scroll cue",
+    "motion": "Infinite marquee ticker plus magnetic buttons"
+  }
+}

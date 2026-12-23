@@ -1,0 +1,68 @@
+{
+  "name": "NOORVA Hair & Beauty Salon",
+  "category": "Hairdresser",
+  "categories": [
+    "Hairdresser",
+    "Beautician",
+    "Beauty salon",
+    "Eyebrow bar",
+    "Mehndi designer",
+    "Skin care clinic",
+    "Waxing hair removal service"
+  ],
+  "country": "Oman",
+  "city": "Muscat",
+  "address": "Sample address, Muscat, Oman",
+  "neighborhood": "City centre",
+  "phone": "+968 9XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Muscat",
+  "location": {
+    "lat": 23.588,
+    "lng": 58.3829
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "9 AM to 9:30 PM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "9 AM to 9:30 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "9 AM to 9:30 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "9 AM to 9:30 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "9 AM to 9:30 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "9 AM to 9:30 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "9 AM to 9:30 PM"
+    }
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 120
+  },
+  "languages": {
+    "primary": "en",
+    "secondary": "ar"
+  },
+  "design": {
+    "direction": "Brutalist grid",
+    "directionBrief": "Monospace type, hard 2px borders, off-white with one neon accent, rigid grid with deliberate overlaps, snappy cuts.",
+    "layout": "Horizontally scrolling showcase band inside a vertical page",
+    "motion": "Pinned section with a counting/rating animation and Framer Motion hover lifts"
+  }
+}

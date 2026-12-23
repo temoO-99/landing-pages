@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #14213d;
+  --color-ink: #0c1529;
+  --color-cream: #f3e9d2;
+  --color-paper: #fbf5e6;
+  --color-red: #be1e2d;
+  --color-gold: #e8b44c;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-navy);
+  font-family: var(--f-body), Georgia, serif;
+  line-height: 1.55;
+}
+
+.site {
+  --display: var(--f-slab), Georgia, serif;
+  --stencil: var(--f-stencil), var(--f-slab), serif;
+  overflow-x: clip;
+}
+.site[lang="ar"] {
+  --display: var(--f-ar-display), var(--f-ar-body), sans-serif;
+  --stencil: var(--f-ar-display), var(--f-ar-body), sans-serif;
+  font-family: var(--f-ar-body), sans-serif;
+  line-height: 1.8;
+}
+.site section[id],
+.site #rating,
+#main {
+  scroll-margin-top: 8rem;
+}
+#main {
+  outline: none;
+}
+
+@layer components {
+  .wrap { width: min(100% - 1.5rem, 76rem); margin-inline: auto; }
+  .display { font-family: var(--display); line-height: 1.25; text-wrap: balance; }
+  .stencil { font-family: var(--stencil); font-size: 1.125rem; }
+  .h2 { font-family: var(--display); font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.2; text-wrap: balance; }
+  .h2-small { font-size: clamp(1.9rem, 3vw, 2.4rem); }
+
+  .stripes {
+    height: 10px;
+    background: repeating-linear-gradient(-45deg, var(--color-red) 0 12px, var(--color-paper) 12px 20px, #3d5a98 20px 32px, var(--color-paper) 32px 40px);
+  }
+
+  .header { position: sticky; top: 0; z-index: 40; background: var(--color-navy); color: var(--color-cream); border-bottom: 3px solid var(--color-gold); }
+  .wordmark { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; font-family: var(--display); font-size: 1.25rem; }
+  .lang-btn { min-height: 44px; min-width: 5.5rem; padding-inline: 1rem; cursor: pointer; font-weight: 600; border: 2px solid var(--color-gold); border-radius: 6px; color: var(--color-paper); }
+  .lang-btn:hover { background: var(--color-gold); color: var(--color-ink); }
+  .lang-btn span[lang="ar"] { font-family: var(--f-ar-body), sans-serif; }
+  .nav-link { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding-inline: 0.5rem; font-weight: 600; white-space: nowrap; }
+  .nav-link:hover { color: var(--color-gold); text-decoration: underline; text-underline-offset: 6px; }
+
+  .bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.75rem; padding-top: 0.75rem; }
+
+  /* Every tile is a vintage sign: solid edge plus an inset keyline */
+  .tile { position: relative; min-width: 0; padding: clamp(1.4rem, 3vw, 2.4rem); border: 3px solid var(--color-navy); border-radius: 14px; background: var(--color-paper); }
+  .tile::after { content: ""; position: absolute; inset: 6px; border: 1px solid currentColor; border-radius: 8px; opacity: 0.45; pointer-events: none; }
+  .tile-navy { background: var(--color-navy); color: var(--color-cream); }
+  .tile-red { background: var(--color-red); color: var(--color-paper); }
+
+  /* Admission-ticket notches on the side edges */
+  .ticket {
+    text-align: center;
+    background:
+      radial-gradient(circle at 0 50%, var(--color-cream) 13px, var(--color-navy) 14px 16px, transparent 17px),
+      radial-gradient(circle at 100% 50%, var(--color-cream) 13px, var(--color-navy) 14px 16px, transparent 17px),
+      var(--color-paper);
+    background-origin: border-box;
+  }
+
+  /* Hero sign */
+  .sign { display: flex; flex-direction: column; overflow: hidden; padding: 0; background: var(--color-navy); color: var(--color-cream); text-align: center; isolation: isolate; }
+  .sign::after { z-index: 5; }
+  .sign-copy { position: relative; z-index: 3; padding: clamp(2.5rem, 5vw, 3.75rem) 1.25rem 0; }
+  .title { font-family: var(--display); font-weight: 400; }
+  .title-top { display: block; font-size: clamp(2.7rem, 9vw, 5.6rem); line-height: 1.12; color: var(--color-paper); text-shadow: 0.05em 0.06em 0 var(--color-red); text-wrap: balance; }
+  .title-bottom { display: block; margin-top: 0.4rem; font-family: var(--stencil); font-size: clamp(1.7rem, 5vw, 2.8rem); color: var(--color-gold); line-height: 1.3; }
+  .scene { position: relative; flex: 1; min-height: clamp(13rem, 28vw, 18rem); margin-top: 1rem; }
+  .scene-layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .awning {
+    position: absolute; z-index: 4; inset-inline: 0; top: 0; height: 24px;
+    background:
+      radial-gradient(circle at 20px 4px, var(--color-red) 19px, transparent 20px) 0 0 / 80px 24px repeat-x,
+      radial-gradient(circle at 20px 4px, var(--color-paper) 19px, transparent 20px) 40px 0 / 80px 24px repeat-x;
+  }
+
+  .pole-tile { display: flex; align-items: center; justify-content: center; padding: 1rem 0.5rem; height: 17rem; }
+  .pole-art { width: 100%; height: 100%; }
+  .pole-stripes { animation: pole 2.4s linear infinite; }
+
+  .rating { display: flex; flex-direction: column; justify-content: center; padding-inline: 1.25rem; }
+  .score { font-family: var(--f-slab), serif; font-size: clamp(3.5rem, 6vw, 4.25rem); line-height: 1.2; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 48px; padding: 0.6rem 1.25rem; border-radius: 8px; border: 2px solid; font-weight: 600; font-size: 1.05rem; transition: transform 0.2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-red { background: var(--color-red); border-color: var(--color-paper); color: var(--color-paper); }
+  .btn-line { border-color: var(--color-gold); color: var(--color-paper); background: var(--color-ink); }
+  .text-link { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: var(--color-gold); align-self: flex-start; }
+
+  .phone-big { font-family: var(--f-slab), serif; font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.3; white-space: nowrap; }
+
+  .board { width: 100%; margin-top: 1.25rem; border-collapse: collapse; }
+  .board tr { border-bottom: 2px dashed rgb(243 233 210 / 0.28); }
+  .board tbody tr:last-child { border-bottom: 0; }
+  .board th, .board td { padding: 0.7rem 0.5rem; vertical-align: middle; }
+  .board th { text-align: start; font-family: var(--stencil); font-size: 1.2rem; font-weight: 400; }
+  .board td { text-align: end; }
+  .board tr[data-today] { background: var(--color-gold); color: var(--color-ink); }
+  .today-tag { display: inline-block; margin-inline-start: 0.5rem; padding: 0 0.45rem; border-radius: 4px; background: var(--color-ink); color: var(--color-paper); font-size: 0.8rem; }
+
+  .map-tile { padding: 10px; background: var(--color-navy); }
+  .map-tile::after { display: none; }
+  .map-tile iframe { display: block; width: 100%; height: 22rem; border: 0; border-radius: 6px; background: var(--color-paper); }
+
+  .sign-off { overflow: hidden; background: var(--color-red); color: var(--color-paper); text-align: center; padding-block: clamp(3.5rem, 7vw, 5rem); }
+  .action { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; text-align: center; }
+
+  @media (max-width: 30rem) {
+    .board td { font-size: 0.9rem; }
+    .board th { font-size: 1.05rem; }
+  }
+
+  .footer { background: var(--color-ink); color: var(--color-cream); }
+
+  @media (min-width: 64rem) {
+    .bento { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; padding-top: 1rem; }
+    .pole-tile { height: auto; min-height: 20rem; }
+    .pole-art { position: absolute; inset: 1rem 0; height: calc(100% - 2rem); }
+    .map-tile { min-height: 34rem; }
+    .map-tile iframe { position: absolute; inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); }
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--color-ink);
+}
+
+.skip { position: absolute; inset-inline-start: 0.5rem; top: -10rem; z-index: 60; background: var(--color-gold); color: var(--color-ink); padding: 0.75rem 1rem; font-weight: 600; }
+.skip:focus { top: 0.5rem; }
+
+@keyframes pole {
+  to { transform: translateY(-48px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pole-stripes { animation: none; }
+  .btn:hover { transform: none; }
+}

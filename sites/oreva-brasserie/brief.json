@@ -1,0 +1,70 @@
+{
+  "name": "Oreva Brasserie Café",
+  "category": "Cafe",
+  "categories": [
+    "Cafe",
+    "Bakery",
+    "Breakfast restaurant",
+    "Coffee shop",
+    "Dessert shop",
+    "Health food store",
+    "Lunch restaurant",
+    "Restaurant",
+    "Salad shop"
+  ],
+  "country": "UAE",
+  "city": "Dubai",
+  "address": "Sample address, Dubai, United Arab Emirates",
+  "neighborhood": "The Palm",
+  "phone": "+971 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dubai",
+  "location": {
+    "lat": 25.2048,
+    "lng": 55.2708
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "8 AM to 12 AM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "8 AM to 12 AM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "8 AM to 12 AM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "8 AM to 12 AM"
+    },
+    {
+      "day": "Friday",
+      "hours": "8 AM to 12 AM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "8 AM to 12 AM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "8 AM to 12 AM"
+    }
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 120
+  },
+  "languages": {
+    "primary": "en",
+    "secondary": "ar"
+  },
+  "design": {
+    "direction": "Editorial warm paper",
+    "directionBrief": "Cream paper texture, deep espresso ink, high-contrast serif display (e.g. Fraunces/Playfair), asymmetric collage-like layout, hand-drawn SVG doodles, a slow marquee strip.",
+    "layout": "Split hero with oversized type on one side and generated SVG art on the other",
+    "motion": "GSAP ScrollTrigger split-text headline reveal plus Framer Motion stagger"
+  }
+}

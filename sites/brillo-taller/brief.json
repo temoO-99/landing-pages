@@ -1,0 +1,62 @@
+{
+  "name": "Brillo Taller",
+  "category": "Car wash",
+  "categories": [
+    "Car wash"
+  ],
+  "country": "Spain",
+  "city": "Madrid",
+  "address": "Calle de Ejemplo, 17, Madrid",
+  "neighborhood": "Centro",
+  "phone": "+34 6XX XX XX XX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madrid",
+  "location": {
+    "lat": 40.4168,
+    "lng": -3.7038
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "9 AM to 8 PM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "9 AM to 8 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "9 AM to 8 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "9 AM to 8 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "9 AM to 8 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "9 AM to 2 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "Closed"
+    }
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 120
+  },
+  "languages": {
+    "primary": "es",
+    "secondary": "en"
+  },
+  "design": {
+    "direction": "Garage industrial",
+    "directionBrief": "Concrete grey with hazard-yellow accents, stencil/condensed type, blueprint grid lines, mechanical snap animations.",
+    "layout": "Horizontally scrolling showcase band inside a vertical page",
+    "motion": "Pinned section with a counting/rating animation and Framer Motion hover lifts"
+  }
+}

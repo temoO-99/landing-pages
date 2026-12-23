@@ -1,0 +1,10 @@
+{
+  "name": "landing-pages",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["sites/*"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "node scripts/typecheck.mjs"
+  }
+}

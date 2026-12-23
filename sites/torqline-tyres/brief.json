@@ -1,0 +1,62 @@
+{
+  "name": "Torqline Tyre Centre",
+  "category": "Auto repair shop",
+  "categories": [
+    "Auto repair shop"
+  ],
+  "country": "UAE",
+  "city": "Abu Dhabi",
+  "address": "Sample address, Abu Dhabi, United Arab Emirates",
+  "neighborhood": "City centre",
+  "phone": "+971 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Abu+Dhabi",
+  "location": {
+    "lat": 24.4539,
+    "lng": 54.3773
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "8 AM to 11 PM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "8 AM to 11 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "8 AM to 11 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "8 AM to 11 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "8 AM to 12 PM, 4 to 10 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "8 AM to 11 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "8 AM to 11 PM"
+    }
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 120
+  },
+  "languages": {
+    "primary": "en",
+    "secondary": "ar"
+  },
+  "design": {
+    "direction": "Showroom dark",
+    "directionBrief": "Carbon black with electric-blue specular highlights, sweeping light-streak SVG, big numerals, glossy depth, cinematic reveals.",
+    "layout": "Full-bleed art hero with a centred wordmark and a scroll cue",
+    "motion": "Infinite marquee ticker plus magnetic buttons"
+  }
+}

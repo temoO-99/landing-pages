@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-petal: #fbeeea;
+  --color-blush: #f2d5cf;
+  --color-champagne: #ecd9b8;
+  --color-gold: #a67f43;
+  --color-wine: #7d2f48;
+  --color-ink: #361a25;
+  --font-display: var(--font-bodoni), "Bodoni MT", Didot, serif;
+  --font-sans: var(--font-jost), "Century Gothic", sans-serif;
+}
+
+html { scroll-padding-top: 8rem; }
+@media (min-width: 768px) { html { scroll-padding-top: 5rem; } }
+
+body {
+  background: var(--color-petal);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+:focus-visible { outline: 2px solid var(--color-wine); outline-offset: 3px; }
+.on-wine :focus-visible { outline-color: var(--color-champagne); }
+
+.skip { position: absolute; left: 1rem; top: -10rem; z-index: 60; }
+.skip:focus { top: 1rem; }
+
+.cover {
+  background:
+    radial-gradient(60% 55% at 85% 12%, #ecd9b8 0%, transparent 70%),
+    radial-gradient(70% 60% at 8% 70%, #f2d5cf 0%, transparent 72%),
+    radial-gradient(50% 40% at 60% 100%, #efdcc4 0%, transparent 70%),
+    #fbeeea;
+}
+.masthead { font-size: clamp(6.5rem, 33vw, 27rem); line-height: 0.86; letter-spacing: -0.035em; }
+
+/* sturdier optical size, so Bodoni hairlines survive in numerals */
+.figure { font-variation-settings: "opsz" 8; }
+
+/* bento: a gold hairline with a second one inset, like a mirror frame */
+.tile { position: relative; border: 1px solid rgb(166 127 67 / 0.6); border-radius: 1.5rem; overflow: hidden; }
+.tile::after { content: ""; position: absolute; inset: 6px; border: 1px solid rgb(166 127 67 / 0.3); border-radius: inherit; pointer-events: none; }
+.tile.arch { border-radius: 999px 999px 1.5rem 1.5rem; }
+.arch { border-radius: 999px 999px 1.5rem 1.5rem; }
+
+@layer components {
+  .btn { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 0.6rem; border-radius: 999px; padding: 0.7rem 1.6rem; font-weight: 500; transition: background-color .4s, color .4s; }
+  .btn-wine { background: var(--color-wine); color: #fff6f3; }
+  .btn-wine:hover { background: var(--color-ink); }
+  .btn-line { border: 1px solid var(--color-gold); color: var(--color-ink); }
+  .btn-line:hover { background: var(--color-champagne); }
+}

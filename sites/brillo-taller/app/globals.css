@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-concrete: #bcbab2;
+  --color-slab: #d9d7cf;
+  --color-asphalt: #1c1e1f;
+  --color-hazard: #f5c400;
+  --color-steel: #3d4448;
+  --color-blueprint: #2d5773;
+}
+
+@theme inline {
+  --font-display: var(--f-display), "Arial Narrow", sans-serif;
+  --font-sans: var(--f-body), system-ui, sans-serif;
+}
+
+html { scroll-padding-top: 4.5rem; }
+body { background: var(--color-concrete); color: var(--color-asphalt); font-family: var(--font-sans); }
+:focus-visible { outline: 3px solid var(--color-blueprint); outline-offset: 3px; }
+.on-dark :focus-visible { outline-color: var(--color-hazard); }
+
+.display { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; line-height: 0.9; text-wrap: balance; }
+
+.grid-lines {
+  background-image:
+    linear-gradient(rgb(45 87 115 / 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(45 87 115 / 0.22) 1px, transparent 1px),
+    linear-gradient(rgb(45 87 115 / 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(45 87 115 / 0.1) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+.grid-lines-dark {
+  background-image:
+    linear-gradient(rgb(217 215 207 / 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(217 215 207 / 0.09) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.hazard { background: repeating-linear-gradient(-45deg, var(--color-hazard) 0 22px, var(--color-asphalt) 22px 44px); }
+
+@layer components {
+  .btn {
+    display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 0.6rem;
+    padding: 0.7rem 1.4rem; font-weight: 700; border: 2px solid var(--color-asphalt);
+  }
+  .btn-hazard { background: var(--color-hazard); color: var(--color-asphalt); box-shadow: 4px 4px 0 var(--color-asphalt); }
+  .btn-plain { background: transparent; color: var(--color-asphalt); }
+}
+
+/* Showcase band: stacked by default, horizontal only when GSAP pins it */
+.band-track { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+@media (min-width: 768px) { .band-track { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.band-on .band-pin { height: 100svh; display: flex; flex-direction: column; overflow: hidden; }
+.band-on .band-window { flex: 1; min-height: 0; overflow: clip; padding-top: 8px; }
+.band-on .band-track { display: flex; height: 100%; width: max-content; }
+.band-on .band-panel { width: min(80vw, 620px); height: 100%; flex: none; }

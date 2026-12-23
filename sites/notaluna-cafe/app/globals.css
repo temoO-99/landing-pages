@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1c1147;
+  --color-cobalt: #2f3ce0;
+  --color-tangerine: #ff7a33;
+  --color-bubble: #ff9bce;
+  --color-sun: #ffd23f;
+  --color-mint: #4be0a8;
+  --color-paper: #f6f3ff;
+}
+
+@theme inline {
+  --font-display: var(--font-baloo), system-ui, sans-serif;
+  --font-sans: var(--font-readex), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+section[id],
+main {
+  scroll-margin-top: 7.5rem;
+}
+
+@media (min-width: 64rem) {
+  section[id],
+  main {
+    scroll-margin-top: 5rem;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px #fff;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+:lang(ar) .display,
+.display:lang(ar) {
+  line-height: 1.3;
+}
+
+.hero-title {
+  font-size: clamp(4.25rem, 11vw, 9.5rem);
+  line-height: 0.9;
+}
+
+.hero-title:lang(ar) {
+  line-height: 1.18;
+}
+
+@media (min-width: 48rem) {
+  .hero-title {
+    font-size: clamp(4.5rem, 10.5vw, 9.5rem);
+  }
+}
+
+/* chunky sticker button (layered so sr-only and colour utilities can override it) */
+@layer components {
+  .btn {
+    display: inline-flex;
+    min-height: 3.25rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    border: 3px solid var(--color-ink);
+    border-radius: 999px;
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    color: var(--color-ink);
+    box-shadow: 0 6px 0 var(--color-ink);
+  }
+}
+
+/* die-cut sticker */
+.sticker {
+  border: 5px solid #fff;
+  box-shadow: 0 8px 0 rgb(28 17 71 / 0.35);
+}
+
+/* punched paper roll */
+.holes {
+  background-image: radial-gradient(circle, var(--color-ink) 4px, transparent 4.5px);
+  background-size: 22px 100%;
+  background-repeat: round no-repeat;
+}
+
+.roll-bar {
+  transform-origin: left center;
+}
+
+[dir="rtl"] .roll-bar {
+  transform-origin: right center;
+}
+
+/* keyboard edge */
+.keys {
+  position: relative;
+  display: flex;
+  height: 4.5rem;
+  overflow: hidden;
+  border-block: 4px solid var(--color-ink);
+  background: var(--color-ink);
+  gap: 3px;
+}
+
+.key {
+  position: relative;
+  flex: 1 0 2.75rem;
+  border-radius: 0 0 10px 10px;
+  background: #fff;
+  transition: transform 0.35s cubic-bezier(0.34, 1.8, 0.5, 1);
+}
+
+.key:hover {
+  transform: translateY(-9px);
+}
+
+.key.has-black::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -0.8rem;
+  z-index: 1;
+  width: 1.45rem;
+  height: 58%;
+  border-radius: 0 0 6px 6px;
+  background: var(--color-ink);
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.bob {
+  animation: bob 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bob {
+    animation: none;
+  }
+  .key {
+    transition: none;
+  }
+}
