@@ -186,7 +186,7 @@ export default function Site() {
             <Fade className="head">
               <h2>{t.findTitle}</h2>
               <p className="body">{t.findBody}</p>
-              <address dir="auto">{brief.address}</address>
+              <address dir="auto">{lang === "ar" ? "عنوان تجريبي، الرياض، المملكة العربية السعودية" : brief.address}</address>
               <Magnetic href={brief.mapsUrl} variant="line" external>
                 <MapPin size={18} aria-hidden="true" />{t.openMaps}
               </Magnetic>
