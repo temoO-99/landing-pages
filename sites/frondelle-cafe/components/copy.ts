@@ -1,0 +1,87 @@
+import brief from "@/brief.json";
+
+export type Lang = "ar" | "en";
+
+const DAYS_AR: Record<string, string> = {
+  Monday: "الاثنين",
+  Tuesday: "الثلاثاء",
+  Wednesday: "الأربعاء",
+  Thursday: "الخميس",
+  Friday: "الجمعة",
+  Saturday: "السبت",
+  Sunday: "الأحد",
+};
+
+export const dayName = (day: string, lang: Lang) => (lang === "ar" ? DAYS_AR[day] : day);
+export const hoursText = (h: string, lang: Lang) =>
+  lang === "ar" ? h.replace("AM", "صباحًا").replace("PM", "مساءً").replace(" to ", " إلى ") : h;
+
+export const copy = {
+  ar: {
+    name: "مطعم ومقهى فرونديل",
+    mark: "فرونديل",
+    skip: "انتقل إلى المحتوى",
+    toggle: "English",
+    toggleLabel: "English – التبديل إلى الإنجليزية",
+    navLabel: "أقسام الصفحة",
+    nav: ["عن المكان", "الأوقات", "الموقع", "تواصل"],
+    // two words per line, same slot count in both languages
+    headline: [["تعالوا", "إلينا،"], ["خذوا", "مقعدًا،"], ["وعلى", "مهلكم."]],
+    lead: "مطعم ومقهى فرونديل، في مدينة الخبر.",
+    call: "اتصلوا بنا",
+    directions: "الاتجاهات",
+    whatsapp: "واتساب",
+    daily: "مفتوح كل يوم",
+    ribbon: ["مطعم ومقهى فرونديل", "مطعم متنوّع الطابع", "الخبر"],
+    aboutTitle: "مكان تتمهّل فيه",
+    aboutBody: "فرونديل مطعم ومقهى متنوّع الطابع، تجدونه في مدينة الخبر.",
+    aboutInvite: "مرّوا علينا، أو اتصلوا قبل أن تنطلقوا.",
+    hoursTitle: "من الصباح إلى الليل",
+    hoursBody: "الأبواب تُفتح 6:30 صباحًا وتُغلق 11 مساءً، طوال أيام الأسبوع.",
+    opens: "6:30 صباحًا",
+    closes: "11 مساءً",
+    ratingTitle: "تقييم تجريبي",
+    reviews: "مراجعة",
+    outOf: "من 5",
+    findTitle: "الطريق إلينا",
+    address: "عنوان تجريبي، الخبر، المملكة العربية السعودية",
+    openMap: "افتحوا في خرائط Google",
+    mapTitle: "خريطة موقع مطعم ومقهى فرونديل",
+    contactTitle: "كلّمونا قبل الزيارة",
+    contactBody: "اتصلوا أو راسلونا على واتساب.",
+    top: "العودة إلى الأعلى",
+  },
+  en: {
+    name: brief.name,
+    mark: "Frondelle",
+    skip: "Skip to content",
+    toggle: "العربية",
+    toggleLabel: "العربية – Switch to Arabic",
+    navLabel: "Page sections",
+    nav: ["About", "Hours", "Find us", "Contact"],
+    headline: [["Come", "by,"], ["sit", "down,"], ["stay", "awhile."]],
+    lead: `${brief.name}, in Al Khobar.`,
+    call: "Call us",
+    directions: "Directions",
+    whatsapp: "WhatsApp",
+    daily: "Open every day",
+    ribbon: [brief.name, brief.category, "Al Khobar"],
+    aboutTitle: "A place to slow down",
+    aboutBody: "Frondelle is an eclectic restaurant and café in Al Khobar.",
+    aboutInvite: "Drop in, or give us a call before you set off.",
+    hoursTitle: "Morning through night",
+    hoursBody: "Doors open at 6:30 AM and close at 11 PM, all seven days of the week.",
+    opens: "6:30 AM",
+    closes: "11 PM",
+    ratingTitle: "Sample rating",
+    reviews: "reviews",
+    outOf: "out of 5",
+    findTitle: "Your way here",
+    address: brief.address,
+    openMap: "Open in Google Maps",
+    mapTitle: `Map showing ${brief.name}`,
+    contactTitle: "Say hello before you visit",
+    contactBody: "Call, or send a message on WhatsApp.",
+    top: "Back to top",
+  },
+} as const;

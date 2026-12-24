@@ -1,0 +1,62 @@
+{
+  "name": "Copperline Barbers",
+  "category": "Barber shop",
+  "categories": [
+    "Barber shop"
+  ],
+  "country": "UAE",
+  "city": "Ras Al Khaimah",
+  "address": "Sample address, Ras Al Khaimah, United Arab Emirates",
+  "neighborhood": "City centre",
+  "phone": "+971 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ras+Al+Khaimah",
+  "location": {
+    "lat": 25.8007,
+    "lng": 55.9762
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "Closed"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "1 to 10 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "1 to 10 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "1 to 10 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "1 to 10 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "1 to 10 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "1 to 10 PM"
+    }
+  ],
+  "rating": {
+    "value": 5,
+    "count": 90
+  },
+  "languages": {
+    "primary": "en",
+    "secondary": "ar"
+  },
+  "design": {
+    "direction": "Dark glam",
+    "directionBrief": "Black with rose-gold gradients, glossy highlights, oversized italic display, spotlight cursor glow, dramatic scroll reveals.",
+    "layout": "Bento-grid layout where information lives in varied-size tiles",
+    "motion": "Layered SVG parallax driven by GSAP ScrollTrigger scrub"
+  }
+}

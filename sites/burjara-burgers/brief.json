@@ -1,0 +1,62 @@
+{
+  "name": "برجارا | Burjara",
+  "category": "Hamburger restaurant",
+  "categories": [
+    "Hamburger restaurant"
+  ],
+  "country": "Saudi Arabia",
+  "city": "Jeddah",
+  "address": "Sample address, Jeddah, Saudi Arabia",
+  "neighborhood": "City centre",
+  "phone": "+966 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jeddah",
+  "location": {
+    "lat": 21.4858,
+    "lng": 39.1925
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "12 PM to 4 AM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "12 PM to 4 AM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "12 PM to 4 AM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "12 PM to 4 AM"
+    },
+    {
+      "day": "Friday",
+      "hours": "1 PM to 4 AM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "12 PM to 4 AM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "12 PM to 4 AM"
+    }
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 360
+  },
+  "languages": {
+    "primary": "ar",
+    "secondary": "en"
+  },
+  "design": {
+    "direction": "Gulf modern heritage",
+    "directionBrief": "Deep green and brushed gold, subtle generic geometric lattice patterns (no religious symbols), elegant bilingual typography, dignified pacing.",
+    "layout": "Editorial layout with a sticky side label and long-form columns",
+    "motion": "Cursor-following glow and tilt cards with Framer Motion, GSAP timeline intro"
+  }
+}

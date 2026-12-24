@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage: #b7c4a6;
+  --color-mist: #d9e0cd;
+  --color-oat: #efe8d6;
+  --color-moss: #25372a;
+  --color-clay: #98462f;
+  --color-straw: #d8b98a;
+  --font-display: var(--font-fredoka), system-ui, sans-serif;
+  --font-body: var(--font-nunito), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-sage);
+  color: var(--color-moss);
+  font-family: var(--font-body);
+}
+
+h1, h2 { font-family: var(--font-display); text-wrap: balance; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.title {
+  font-size: clamp(2.25rem, 5.5vw, 4.25rem);
+  line-height: 1.02;
+  font-weight: 600;
+}
+
+.card {
+  position: sticky;
+  top: 4rem;
+  min-height: calc(100svh - 4rem);
+  display: flex;
+  align-items: center;
+  overflow: clip;
+  box-shadow: 0 -14px 40px -18px rgb(37 55 42 / 0.45);
+}
+
+.marker { display: block; position: relative; top: -4rem; height: 0; }
+
+.btn {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.float { animation: float 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.float-slow { animation: float 11s ease-in-out -4s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes float {
+  50% { transform: translateY(-14px) rotate(1.5deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float, .float-slow { animation: none; }
+}

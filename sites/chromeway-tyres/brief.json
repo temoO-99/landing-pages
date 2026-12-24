@@ -1,0 +1,62 @@
+{
+  "name": "Chromeway Tyre Center",
+  "category": "Car repair and maintenance service",
+  "categories": [
+    "Car repair and maintenance service"
+  ],
+  "country": "UAE",
+  "city": "Abu Dhabi",
+  "address": "Sample address, Abu Dhabi, United Arab Emirates",
+  "neighborhood": "City centre",
+  "phone": "+971 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Abu+Dhabi",
+  "location": {
+    "lat": 24.4539,
+    "lng": 54.3773
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "10 AM to 10 PM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "10 AM to 10 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "10 AM to 10 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "10 AM to 10 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "Closed"
+    },
+    {
+      "day": "Saturday",
+      "hours": "10 AM to 10 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "10 AM to 10 PM"
+    }
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 150
+  },
+  "languages": {
+    "primary": "en",
+    "secondary": "ar"
+  },
+  "design": {
+    "direction": "Chrome retro-future",
+    "directionBrief": "Silver gradients, speed lines, italic wide sans, chrome-like SVG shapes, sense of motion on scroll.",
+    "layout": "Full-bleed art hero with a centred wordmark and a scroll cue",
+    "motion": "Infinite marquee ticker plus magnetic buttons"
+  }
+}

@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f2e9d8;
+  --color-paper-deep: #e7d9bd;
+  --color-sheet: #fbf6ea;
+  --color-ink: #2b1a12;
+  --color-ink-soft: #5a4334;
+  --color-palm: #1f4a39;
+  --color-date: #c4862e;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.site {
+  --display: var(--f-fraunces), Georgia, serif;
+  font-family: var(--f-plex), system-ui, sans-serif;
+  line-height: 1.7;
+  overflow-x: clip;
+  background-color: var(--color-paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .24 0 0 0 0 .12 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.site[lang="ar"] {
+  --display: var(--f-amiri), serif;
+}
+
+.display {
+  font-family: var(--display);
+  font-weight: 600;
+  font-variation-settings: "SOFT" 50;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.site[lang="ar"] .display {
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.h-hero {
+  font-size: clamp(3.4rem, 14vw, 5.5rem);
+}
+@media (min-width: 900px) {
+  .h-hero {
+    font-size: clamp(4.5rem, 8.4vw, 8.2rem);
+  }
+}
+.h-sec {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+}
+
+/* word masks: padding keeps Arabic dots and Latin descenders unclipped */
+.mask {
+  display: inline-block;
+  overflow: clip;
+  padding: 0.18em 0.06em 0.22em;
+  margin: -0.18em -0.06em -0.22em;
+  vertical-align: top;
+}
+.word {
+  display: inline-block;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-date);
+  outline-offset: 3px;
+}
+section[id] {
+  scroll-margin-top: 8rem;
+}
+
+.btn {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  transition: transform 0.2s;
+}
+.btn:hover {
+  transform: translateY(-3px) rotate(-1deg);
+}
+
+.torn {
+  clip-path: polygon(0 4%, 8% 0, 19% 3%, 33% 0, 47% 4%, 62% 1%, 76% 3%, 90% 0, 100% 3%, 99% 96%, 88% 100%, 73% 97%, 58% 100%, 41% 96%, 27% 100%, 12% 97%, 1% 100%);
+}
+.tape {
+  position: absolute;
+  height: 26px;
+  width: 92px;
+  background: rgb(196 134 46 / 0.55);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 60s linear infinite;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+  .btn {
+    transition: none;
+  }
+}

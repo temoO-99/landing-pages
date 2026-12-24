@@ -1,0 +1,62 @@
+{
+  "name": "Frondelle Restaurant and Café",
+  "category": "Eclectic restaurant",
+  "categories": [
+    "Eclectic restaurant"
+  ],
+  "country": "Saudi Arabia",
+  "city": "Al Khobar",
+  "address": "Sample address, Al Khobar, Saudi Arabia",
+  "neighborhood": "City centre",
+  "phone": "+966 5X XXX XXXX",
+  "whatsappUrl": "#contact",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al+Khobar",
+  "location": {
+    "lat": 26.2172,
+    "lng": 50.1971
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "6:30 AM to 11 PM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "6:30 AM to 11 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "6:30 AM to 11 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "6:30 AM to 11 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "6:30 AM to 11 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "6:30 AM to 11 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "6:30 AM to 11 PM"
+    }
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 130
+  },
+  "languages": {
+    "primary": "ar",
+    "secondary": "en"
+  },
+  "design": {
+    "direction": "Editorial warm paper",
+    "directionBrief": "Cream paper texture, deep espresso ink, high-contrast serif display (e.g. Fraunces/Playfair), asymmetric collage-like layout, hand-drawn SVG doodles, a slow marquee strip.",
+    "layout": "Split hero with oversized type on one side and generated SVG art on the other",
+    "motion": "GSAP ScrollTrigger split-text headline reveal plus Framer Motion stagger"
+  }
+}

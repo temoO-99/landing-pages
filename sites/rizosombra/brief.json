@@ -1,0 +1,64 @@
+{
+  "name": "Rizosombra",
+  "category": "Hair salon",
+  "categories": [
+    "Hair salon",
+    "Beauty salon",
+    "Spa"
+  ],
+  "country": "Spain",
+  "city": "Barcelona",
+  "address": "Sample address, Barcelona, Spain",
+  "neighborhood": "City centre",
+  "phone": "+34 6XX XXX XXX",
+  "whatsappUrl": null,
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barcelona",
+  "location": {
+    "lat": 41.3874,
+    "lng": 2.1686
+  },
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "Closed"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "10 AM to 8 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "10 AM to 8 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "10 AM to 8 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "Closed"
+    },
+    {
+      "day": "Saturday",
+      "hours": "Closed"
+    },
+    {
+      "day": "Sunday",
+      "hours": "Closed"
+    }
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 640
+  },
+  "languages": {
+    "primary": "es",
+    "secondary": "en"
+  },
+  "design": {
+    "direction": "Soft botanical",
+    "directionBrief": "Sage, clay and oat, organic blob shapes and leaf line-art in SVG, rounded humanist sans, gentle floating motion.",
+    "layout": "Stacked sticky-card narrative that layers as you scroll",
+    "motion": "Clip-path section transitions with GSAP and Framer Motion springs"
+  }
+}
